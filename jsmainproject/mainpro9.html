@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Bookstore</title>
+  <link rel="stylesheet" href="stylemain9.css">
+  </head>
+
+<body>
+  <div class="container">
+    <h1>📚 Online Bookstore</h1>
+    
+    <div class="form">
+      <input type="text" id="title" placeholder="Book Title">
+      <input type="text" id="author" placeholder="Author">
+      <input type="number" id="price" placeholder="Price">
+      <select id="category">
+        <option value="">Category</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Non-Fiction">Non-Fiction</option>
+        <option value="Science">Science</option>
+        <option value="History">History</option>
+      </select>
+      <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <div class="filters">
+      <input type="text" id="search" placeholder="Search by title or author" onkeyup="displayBooks()">
+      <select id="filterCategory" onchange="displayBooks()">
+        <option value="">All Categories</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Non-Fiction">Non-Fiction</option>
+        <option value="Science">Science</option>
+        <option value="History">History</option>
+      </select>
+      <input type="number" id="minPrice" placeholder="Min Price" oninput="displayBooks()">
+      <input type="number" id="maxPrice" placeholder="Max Price" oninput="displayBooks()">
+      <button class="clear-btn" onclick="clearAll()">Clear All</button>
+    </div>
+
+    <div class="book-list">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th><th>Author</th><th>Price</th><th>Category</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="bookTable"></tbody>
+      </table>
+    </div>
+
+    <div class="cart">
+      <h3>🛒 Shopping Cart</h3>
+      <ul id="cartList"></ul>
+    </div>
+  </div>
+  
+
+  <script src="main9.js"></script>
+</body>
+</html>

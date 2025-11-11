@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Music Player</title>
+  <link rel="stylesheet" href="stylemain3.css">
+  </head>
+<body>
+
+  <div class="player">
+    <h2 id="songTitle">🎵 No song playing</h2>
+
+    <div class="controls">
+      <button onclick="prevSong()">⏮️</button>
+      <button onclick="playSong()">▶️</button>
+      <button onclick="pauseSong()">⏸️</button>
+      <button onclick="stopSong()">⏹️</button>
+      <button onclick="nextSong()">⏭️</button>
+    </div>
+
+    <div class="volume-control">
+      <label>Volume:</label>
+      <input type="range" id="volume" min="0" max="1" step="0.1" value="0.5">
+    </div>
+
+    <div class="info" id="info"></div>
+    <div class="duration" id="duration">Duration: 00:00 / 00:00</div>
+  </div>
+
+  <audio id="audioPlayer"></audio>
+
+
+  <script src="main3.js"></script>
+  </body>
+  </html>
